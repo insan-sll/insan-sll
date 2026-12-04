@@ -3,7 +3,7 @@
 Industrial engineering student building tools for operations: supply chain, procurement and finance processes.
 Currently on exchange in Seoul, looking for an internship in Germany from March 2027.
 
-**Portfolio:** [flux-ops-portfolio.vercel.app](https://flux-ops-portfolio.vercel.app)
+**Portfolio:** [insankoesem.dev](https://insankoesem.dev)
 
 | Project | What it does | Demo |
 |---|---|---|
