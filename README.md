@@ -1,7 +1,7 @@
 ### Hi, I'm Insan
 
 Industrial engineering student building tools for operations: supply chain, procurement and finance processes.
-Currently on exchange in Seoul, looking for an internship in Germany from March 2027.
+Currently on exchange in Seoul, looking for an internship in Germany from February/March 2027.
 
 **Portfolio:** [insankoesem.dev](https://insankoesem.dev)
 
